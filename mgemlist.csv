@@ -1,4 +1,5 @@
 Name,Author,Description,Website,Repository,Repo Options,Protocol
+gettextpo,gemmaro,GNU gettext PO parser library with libgettextpo.,https://github.com/ruby-gettext/gettextpo,https://github.com/ruby-gettext/gettextpo.git,"",git
 mruby-alarm,k0u5uk3,Alarm Module,https://github.com/k0u5uk3/mruby-alarm,https://github.com/k0u5uk3/mruby-alarm.git,"",git
 mruby-allegro,cremno,mruby binding to Allegro 5,https://github.com/cremno/mruby-allegro,https://github.com/cremno/mruby-allegro.git,"",git
 mruby-allocate,ppibburr,Class allocate,https://github.com/ppibburr/mruby-allocate,https://github.com/ppibburr/mruby-allocate.git,"",git
@@ -33,8 +34,10 @@ mruby-cache,charlescui,mruby inter process share memory cache,https://github.com
 mruby-capability,MATSUMOTO Ryosuke,Linux Capability Binding,https://github.com/matsumotory/mruby-capability,https://github.com/matsumotory/mruby-capability.git,"",git
 mruby-capacity,pyama86,mruby capacity interface,https://github.com/pyama86/mruby-capacity,https://github.com/pyama86/mruby-capacity.git,"",git
 mruby-catch-throw,Corey Powell,catch and throw for mruby.,https://github.com/IceDragon200/mruby-catch-throw,https://github.com/IceDragon200/mruby-catch-throw,"",git
+mruby-cbor,Hendrik Beskow,CBOR (RFC 8949) Implementation in mruby.,https://github.com/Asmod4n/mruby-cbor,https://github.com/Asmod4n/mruby-cbor.git,"",git
 mruby-cfunc,Yuichiro MASUI,Interface to C functions based on libffi.,https://github.com/mrbgems/mruby-cfunc,https://github.com/mrbgems/mruby-cfunc.git,"",git
 mruby-cgroup,MATSUMOTO Ryosuke,cgroup binding,https://github.com/matsumotory/mruby-cgroup,https://github.com/matsumotory/mruby-cgroup.git,"",git
+mruby-chan,7919,"An easy-to-use, nonblocking IPC library for mruby",https://github.com/0x1eef/mruby-chan,https://github.com/0x1eef/mruby-chan.git,"",git
 mruby-changefinder,MATSUMOTO Ryosuke,Detect change point via continuous outlier and smoothing,https://github.com/matsumotory/mruby-changefinder,https://github.com/matsumotory/mruby-changefinder.git,"",git
 mruby-channel,bggd,named FIFO queue with multithreading,https://github.com/bggd/mruby-channel,https://github.com/bggd/mruby-channel.git,"",git
 mruby-chipmunk2d,Corey Powell,chipmunk2d bindings,https://github.com/IceDragon200/mruby-chipmunk2d,https://github.com/IceDragon200/mruby-chipmunk2d,"",git
@@ -44,6 +47,7 @@ mruby-clang-plugin,Takeshi Watanabe,clang plugin to check mruby API call mistake
 mruby-class-attribute,Hanami developers (ported by Paweł Świątkowski),inheritable class attributes ported from Hanami,https://github.com/katafrakt/mruby-class-attribute,https://github.com/katafrakt/mruby-class-attribute.git,"",git
 mruby-cmake-build,Lanza Schneider,CMake configuration (CMakeLists.txt) generator for mruby.,https://github.com/LanzaSchneider/mruby-cmake-build,https://github.com/LanzaSchneider/mruby-cmake-build.git,"",git
 mruby-cocoa,Yuichiro MASUI,Interface to Cocoa based on Objective-C Runtime and mruby-cfunc.,https://github.com/mobiruby/mruby-cocoa,https://github.com/mobiruby/mruby-cocoa.git,"",git
+mruby-command,7919,"Go-inspired, non-blocking commands for mruby",https://github.com/0x1eef/mruby-command,https://github.com/0x1eef/mruby-command.git,"",git
 mruby-concurrently,Christopher Aue,A concurrency framework based on fibers,https://github.com/christopheraue/m-ruby-concurrently,https://github.com/christopheraue/m-ruby-concurrently.git,"",git
 mruby-config,MATSUMOTO Ryosuke,With mruby we continuously switching between Ruby and C code. mruby-config gives you an easy way to maintain configuration values on both sides.,https://github.com/matsumotory/mruby-config,https://github.com/matsumotory/mruby-config.git,"",git
 mruby-consul,Yohei Kawahara,Consul HTTP API Client.,https://github.com/inokappa/mruby-consul,https://github.com/inokappa/mruby-consul.git,"",git
@@ -54,6 +58,7 @@ mruby-criu,MATSUMOTO Ryosuke,"CRIU, Checkpoint Restart In Userspace for Linux, c
 mruby-cross-compile-on-mac-osx,MATSUMOTO Ryosuke,"Cross compile osx, linux or win32 binary of mruby on Mac OSX",https://github.com/matsumotory/mruby-cross-compile-on-mac-osx,https://github.com/matsumotory/mruby-cross-compile-on-mac-osx.git,"",git
 mruby-curl,mattn,CURL HTTP Client,https://github.com/mattn/mruby-curl,https://github.com/mattn/mruby-curl.git,"",git
 mruby-curses,Jared Breeden,Curses for mruby. Links to NCurses or PDCurses.,https://github.com/jbreeden/mruby-curses,https://github.com/jbreeden/mruby-curses.git,"",git
+mruby-cyberarm_engine,cyberarm,Yet another framework for building games with Gosu,https://github.com/cyberarm/cyberarm_engine,https://github.com/cyberarm/cyberarm_engine.git,"",git
 mruby-datadog,Yohei Kawahara,Datadog API Client.,https://github.com/inokappa/mruby-datadog,https://github.com/inokappa/mruby-datadog.git,"",git
 mruby-delegate,dearblue,delegate implementation for mruby,https://github.com/dearblue/mruby-delegate,https://github.com/dearblue/mruby-delegate.git,"",git
 mruby-digest,"Internet Initiative Japan., Inc.","MD5, RMD160, SHA1, SHA256, SHA384, SHA512 and HMAC Digests.",https://github.com/iij/mruby-digest,https://github.com/iij/mruby-digest.git,"",git
@@ -104,6 +109,8 @@ mruby-gntp,mattn,Growl Notification Transfer Protocol,https://github.com/mattn/m
 mruby-gobject,ppibburr,Bindings to GObject. uses mruby-girffi,https://github.com/ppibburr/mruby-gobject,https://github.com/ppibburr/mruby-gobject.git,"",git
 mruby-gobject-introspection,ppibburr,bindings to GObjectIntrospection (libgirepository),https://github.com/ppibburr/mruby-gobject-introspection,https://github.com/ppibburr/mruby-gobject-introspection.git,"",git
 mruby-gosu,cyberarm,mruby wrapper for the Gosu game library,https://github.com/cyberarm/mruby-gosu,https://github.com/cyberarm/mruby-gosu.git,"",git
+mruby-gpu-narray,Yuji Teshima,Numo-like N-dimensional array computed on the GPU via Vulkan Compute,https://github.com/yujiteshima/mruby-gpu-narray,https://github.com/yujiteshima/mruby-gpu-narray.git,"",git
+mruby-graphviz,gemmaro,Graphviz binding for mruby to render DOT language graph diagram,https://codeberg.org/gemmaro/mruby-graphviz,https://codeberg.org/gemmaro/mruby-graphviz.git,"",git
 mruby-growthforecast,MATSUMOTO Ryosuke,GrowthForecast client class,https://github.com/matsumotory/mruby-growthforecast,https://github.com/matsumotory/mruby-growthforecast.git,"",git
 mruby-gsl,"Paolo Bosetti, University of Trento",Wrapper to GNU Scientific Library (GSL).,https://github.com/UniTN-Mechatronics/mruby-gsl,https://github.com/UniTN-Mechatronics/mruby-gsl.git,"",git
 mruby-gtk2,ppibburr,Bindings to Gtk2. uses mruby-girffi,https://github.com/ppibburr/mruby-gtk2,https://github.com/ppibburr/mruby-gtk2.git,"",git
@@ -131,12 +138,14 @@ mruby-ionice,takumakume,Ionice class,https://github.com/takumakume/mruby-ionice,
 mruby-ipaddr,iij,IPAddr class,https://github.com/iij/mruby-ipaddr,https://github.com/iij/mruby-ipaddr.git,"",git
 mruby-ipfilter,tap1ra,IPFilter class,https://github.com/pepabo/mruby-ipfilter,https://github.com/pepabo/mruby-ipfilter.git,"",git
 mruby-ipvs,YOSHIKAWA Ryota,interface to IP Virtual Server (IPVS) for mruby,https://github.com/rrreeeyyy/mruby-ipvs,https://github.com/rrreeeyyy/mruby-ipvs,--recursive,git
+mruby-jail,7919,"Enumerate, modify, and create FreeBSD jails with mruby and libjail(3)",https://github.com/0x1eef/mruby-jail,https://github.com/0x1eef/mruby-jail.git,"",git
 mruby-javascriptcore,ppibburr,bindings to an from JavaScript for JavaScriptCore from WebKitGTK,https://github.com/ppibburr/mruby-javascriptcore,https://github.com/ppibburr/mruby-javascriptcore.git,"",git
 mruby-jpeg,Carson McDonald,JPeg library,https://github.com/carsonmcdonald/mruby-jpeg,https://github.com/carsonmcdonald/mruby-jpeg.git,"",git
 mruby-json,mattn,JavaScript Object Notation,https://github.com/mattn/mruby-json,https://github.com/mattn/mruby-json.git,"",git
 mruby-jvm,jkutner,Utility for invoking the JVM,https://github.com/jkutner/mruby-jvm,https://github.com/jkutner/mruby-jvm.git,"",git
 mruby-jwt,Naoki AINOYA,A mruby implementation of JSON Web Token draft 06,https://github.com/prevs-io/mruby-jwt,https://github.com/prevs-io/mruby-jwt.git,"",git
 mruby-k2hash,Ryo Okubo,mruby binding of yahoojapan/k2hash,https://github.com/syucream/mruby-k2hash,https://github.com/syucream/mruby-k2hash.git,"",git
+mruby-kernel-process,7919,Kernel::Process is a bridge between mruby and FreeBSD's process table,https://github.com/0x1eef/mruby-kernel-process,https://github.com/0x1eef/mruby-kernel-process.git,"",git
 mruby-kmp,santazhang,KMP searching algorithm in mruby,https://github.com/santazhang/mruby-kmp,https://github.com/santazhang/mruby-kmp.git,"",git
 mruby-knn-detector,tsurubee,Anomaly detector based on K-Nearest Neighbor,https://github.com/tsurubee/mruby-knn-detector,https://github.com/tsurubee/mruby-knn-detector.git,"",git
 mruby-leapmotion,crimsonwoods,Providing wrapper classes for Leap Motion SDK.,https://github.com/crimsonwoods/mruby-leapmotion,https://github.com/crimsonwoods/mruby-leapmotion.git,"",git
@@ -148,6 +157,7 @@ mruby-libsodium,Hendrik Beskow,mruby wrapper for libsodium.,https://github.com/A
 mruby-limits,ksss,Const collection of limits.h,https://github.com/ksss/mruby-limits,https://github.com/ksss/mruby-limits.git,"",git
 mruby-linenoise,Hendrik Beskow,"linenoise for mruby, a line editing library akin to readline",https://github.com/Asmod4n/mruby-linenoise,https://github.com/Asmod4n/mruby-linenoise.git,"",git
 mruby-linux-namespace,Russel Hunter Yukawa / Uchio Kondo,A mgem to utilize linux namespaces,https://github.com/haconiwa/mruby-linux-namespace,https://github.com/haconiwa/mruby-linux-namespace.git,"",git
+mruby-llm,7919,mruby's most capable AI runtime,https://llmrb.github.io/mruby-llm,https://github.com/llmrb/mruby-llm.git,"",git
 mruby-lmdb,Hendrik Beskow,mruby wrapper for Lightning Memory-Mapped Database from Symas.,https://github.com/Asmod4n/mruby-lmdb,https://github.com/Asmod4n/mruby-lmdb.git,"",git
 mruby-localmemcache,MATSUMOTO Ryosuke,localmemcache binding,https://github.com/matsumotory/mruby-localmemcache,https://github.com/matsumotory/mruby-localmemcache.git,"",git
 mruby-logger,katzer,A simple but sophisticated logging utility,https://github.com/katzer/mruby-logger,https://github.com/katzer/mruby-logger.git,"",git
@@ -316,3 +326,4 @@ mruby-zest,fundamental,Widget classes for the mruby-zest framework,https://githu
 mruby-zlib,Jared Breeden,ZLib bindings for mruby,https://github.com/jbreeden/mruby-zlib,https://github.com/jbreeden/mruby-zlib.git,"",git
 mruby-zmq,Hendrik Beskow,mruby bindings for libzmq4,https://github.com/zeromq/mruby-zmq,https://github.com/zeromq/mruby-zmq.git,"",git
 mruby-zstd,dearblue,mruby bindings for zstd,https://github.com/dearblue/mruby-zstd,https://github.com/dearblue/mruby-zstd.git,"",git
+typedargs,Hendrik Beskow,A tiny operator‑typed CLI language for structured data.,https://github.com/Asmod4n/typedargs,https://github.com/Asmod4n/typedargs.git,"",git
