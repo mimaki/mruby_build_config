@@ -42,7 +42,7 @@ begin
   3.times {result.delete_at(0)}
 
   # Make mgemlist.csv
-  `ruby mgemcsv.rb`
+  # `ruby mgemcsv.rb`
 
   # Load mgemlist.csv
   csv = CSV.read 'mgemlist.csv'
@@ -70,6 +70,7 @@ begin
       res = repo[-OS_NUM..-1]
       puts "#{res} #{repo[0]}" if $DEBUG
       next if res.join.size == 0
+      next if res.count("×") == res.size
 
       lines += 1
 
